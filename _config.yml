@@ -1,0 +1,23 @@
+# Internal editorial policy and review evidence are not website content.
+# Keep the legal HTML pages and their CSS available at their existing URLs.
+exclude:
+  - "*.md"
+  - "**/*.md"
+  - "*.json"
+  - "**/*.json"
+  - AGENTS.md
+  - .local-verification
+  - private
+  - drafts
+  - tests
+  - scripts
+  - .sass-cache
+  - .jekyll-cache
+  - gemfiles
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle
+  - vendor/cache
+  - vendor/gems
+  - vendor/ruby
