@@ -1,0 +1,25 @@
+/* CardScanAI legal-page presentation; legal text and effective dates unchanged. */
+:root { --dl-primary: #00665b; }
+* { box-sizing: border-box; }
+html { background: #fff; color-scheme: light; }
+body.dl-content { width: 100%; margin-top: 0; margin-bottom: 0; padding: 24px 12px 40px; }
+main { width: auto; margin: 0; padding: 0; }
+header, section { padding: 0; border: 0; border-radius: 0; background: #fff; }
+section + section { margin-top: 32px; }
+h1 { margin: 0 0 20px; font-size: 28px; line-height: 1.35; border: 0; }
+.updated, .eyebrow, footer { font-size: 14px; color: #555; }
+.highlight, .notice { margin: 24px 0; padding: 0; border: 0; background: none; box-shadow: none; }
+table { table-layout: fixed; }
+th, td { overflow-wrap: anywhere; word-break: normal; vertical-align: top; }
+.dl-content th, .dl-content td { padding: 10px 6px; }
+.dl-content th { color: #1a1a1a; background: #fff; }
+a { color: var(--dl-primary); text-decoration: underline; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid var(--dl-primary); outline-offset: 3px; }
+hr { border: 0; border-top: 1px solid #e5e5e5; margin: 40px 0; }
+footer { padding-top: 24px; }
+@media (min-width: 768px) {
+  body.dl-content { padding: 40px 16px 56px; }
+  h1 { font-size: 34px; }
+  .dl-content h2 { font-size: 27px !important; }
+  .dl-content h3 { font-size: 21px !important; }
+}

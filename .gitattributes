@@ -1,0 +1,4 @@
+DGI_LINK_*.md -text whitespace=cr-at-eol
+dgilink-content.css -text
+*.html text eol=lf
+legal-content.css text eol=lf
